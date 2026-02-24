@@ -19,7 +19,7 @@ public class PercabanganNo2{
             System.out.println("\nTermasuk kubus");
         }
         else{
-            System.out.println("]nTidak termasuk kubus");
+            System.out.println("\nTidak termasuk kubus");
         }
         
     }
